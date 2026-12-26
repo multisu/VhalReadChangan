@@ -1,0 +1,10 @@
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\ICar.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\hardware\CarPropertyConfig.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\hardware\CarPropertyValue.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\hardware\property\CarPropertyEvent.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\hardware\property\ICarProperty.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\android\car\hardware\property\ICarPropertyEventListener.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\my\changan\vhalread\CarConnector.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\my\changan\vhalread\MainActivity.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\my\changan\vhalread\VhalIds.java
+C:\Users\Sergey\AndroidStudioProjects\CS55Plus\VhalReadApp\src\my\changan\vhalread\VhalLog.java

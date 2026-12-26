@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="my.changan.vhalread"
+    android:versionCode="3"
+    android:versionName="3.0">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28"/>
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <!--
+      android:process = имя из белого списка CarService (PKG_FOR_CD569).
+      ICarImpl.getCarService() проверяет имя процесса вызывающего, а не пакета;
+      запуск в процессе с именем из whitelist обходит проверку (проверено на HU
+      25.12.2026 для чтения всех 771 ID, включая CAR_POWERTRAIN и HVAC).
+    -->
+    <application
+        android:allowBackup="false"
+        android:debuggable="true"
+        android:label="VhalRead CS55+"
+        android:process="com.iflytek.autofly.carinfo">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="VhalRead CS55+">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
